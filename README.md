@@ -1,5 +1,5 @@
 # PrepWise AI Planner 🚀
-**Live Demo:** [https://your-app-link-here.vercel.app](https://your-app-link-here.vercel.app)
+**Live Demo:** [https://prepwise-lite-tawny.vercel.app/](https://prepwise-lite-tawny.vercel.app/)
 
 PrepWise AI Planner is an intelligent study assistant designed to streamline the academic planning process. By leveraging the power of Groq's high-speed AI inference and Supabase’s robust database management, this application enables students to generate, save, and manage customized study roadmaps in seconds.
 
